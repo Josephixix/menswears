@@ -80,7 +80,7 @@ export default function Navbar() {
 
           {/* Top */}
           <div className="flex items-center justify-between px-6 py-6 border-b">
-            <span className="text-lg font-semibold">Brand</span>
+            <span className="text-lg font-semibold">MENSWEAR</span>
             <button
               onClick={() => setOpen(false)}
               className="text-4xl leading-none"
